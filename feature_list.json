@@ -76,11 +76,14 @@
       "area": "import",
       "title": "Tìm được đoạn cuối đã import",
       "user_visible_behavior": "Sau khi import mẫu Simulator, tìm tailmarker hiển thị kết quả đoạn cuối.",
-      "status": "in_progress",
+      "status": "passing",
       "verification": [
         "Chạy ImportTailTests.testSearchFindsImportedTail trên Simulator; kết quả source simulator:2 phải xuất hiện."
       ],
-      "evidence": [],
+      "evidence": [
+        "Bài 11 trên iPhone 17 Pro Max / iOS 26.4: cùng test đoạn cuối 65 → 65 → 0; log import_parse 3 → 2 trước sửa và 3 → 3 sau sửa, search_submit 0 → 1.",
+        "swift test --package-path NotesCore: 5 test pass. Diff fixture, UI test và project rỗng; xem claude-progress.md."
+      ],
       "notes": ""
     }
   ]

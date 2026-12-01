@@ -1,4 +1,5 @@
 import NotesCore
+import OSLog
 import SwiftUI
 
 @main
@@ -9,6 +10,7 @@ struct NotesLabApp: App {
 }
 
 struct NotesView: View {
+    private static let pipelineLog = Logger(subsystem: "com.harnesslab.notes", category: "NotePipeline")
     @State private var notes: [Note] = []
     @State private var query = ""
     @State private var importFailed = false
@@ -35,6 +37,10 @@ struct NotesView: View {
                     List {
                         TextField("Tìm trong ghi chú", text: $query)
                             .accessibilityIdentifier("search-query")
+                            .onSubmit {
+                                let count = NotesSearch.matches(query, in: notes).count
+                                Self.pipelineLog.notice("event=search_submit resultCount=\(count, privacy: .public)")
+                            }
                         ForEach(NotesSearch.matches(query, in: notes)) { match in
                             if let note = notes.first(where: { $0.id == match.noteID }) {
                                 VStack(alignment: .leading) {
@@ -68,8 +74,11 @@ struct NotesView: View {
                     throw CocoaError(.fileNoSuchFile)
                 }
                 let text = try String(contentsOf: url, encoding: .utf8)
-                let parts = text.components(separatedBy: "\n\n")
-                return Note(id: id, title: parts[0], markdown: parts.dropFirst().prefix(2).joined(separator: "\n\n"))
+                let note = NoteFixture.parse(id: id, text: text)
+                let inputCount = text.components(separatedBy: "\n\n").count - 1
+                let storedCount = note.markdown.isEmpty ? 0 : note.markdown.components(separatedBy: "\n\n").count
+                Self.pipelineLog.notice("event=import_parse fixture=\(id, privacy: .public) inputParagraphs=\(inputCount, privacy: .public) outputParagraphs=\(storedCount, privacy: .public)")
+                return note
             }
         } catch {
             importFailed = true

@@ -26,3 +26,15 @@ import Testing
     #expect(result.map(\.paragraph) == [1])
     #expect(result.map(\.passage) == ["Use Simulator."])
 }
+
+@Test func fixtureParserPreservesTailParagraph() {
+    let note = NoteFixture.parse(
+        id: "simulator",
+        text: "Simulator\n\nFirst\n\nSecond\n\ntailmarker"
+    )
+    #expect(note.title == "Simulator")
+    #expect(note.markdown == "First\n\nSecond\n\ntailmarker")
+    let matches = NotesSearch.matches("tailmarker", in: [note])
+    #expect(matches.map(\.noteID) == ["simulator"])
+    #expect(matches.map(\.paragraph) == [2])
+}
