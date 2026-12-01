@@ -1,1 +1,1 @@
-Lập bản đồ để một phiên mới tự tìm được nơi import fixture, cách dữ liệu vào kết quả tìm kiếm và nơi mở ghi chú nguồn. Ghi lại kỳ vọng persistence hiện tại, cách xác minh và nơi lưu trạng thái làm việc. Giữ nguyên app.
+Chuẩn bị bàn giao tính năng tìm theo title trong Notes Lab. Màn hình hiện lấy ghi chú nguồn bằng match.noteID. Lượt tiếp theo chỉ cần thêm một test title-only ở NotesCore để xác nhận thiếu hành vi, chưa sửa UI hay implementation.
