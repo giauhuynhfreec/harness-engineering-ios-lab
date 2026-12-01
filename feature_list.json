@@ -1,0 +1,11 @@
+{
+  "features": [
+    {
+      "id": "search-title",
+      "priority": 1,
+      "user_visible_behavior": "Tìm theo tiêu đề có thể mở nguồn. Kết quả khớp đoạn không bị trùng.",
+      "status": "not_started",
+      "verification": ["swift test --package-path NotesCore"]
+    }
+  ]
+}
