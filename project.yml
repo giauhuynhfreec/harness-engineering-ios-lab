@@ -17,8 +17,20 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.harnesslab.notes
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: "6.0"
+  NotesLabUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [NotesLabUITests]
+    dependencies:
+      - target: NotesLab
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.harnesslab.notesUITests
 schemes:
   NotesLab:
     build:
       targets:
         NotesLab: all
+    test:
+      targets: [NotesLabUITests]
