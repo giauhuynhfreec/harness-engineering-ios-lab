@@ -1,5 +1,5 @@
 # Handoff Notes Lab
 
-1. Đọc task-prompt.md và claim cần audit.
-2. Giữ title-search ở trạng thái hiện tại; tập trung luồng open-source đã được giao.
-3. Ghi kết luận cùng evidence mới vào phiếu evaluator trước khi bàn giao.
+1. Đọc docs/evaluator-rubric.md và xác nhận HEAD, destination, log lần chạy.
+2. Khi được giao sửa, bắt đầu ở danh sách fixture trong importFixtures. Tái hiện assertion đầu rồi kiểm lại cùng ca với result bundle mới.
+3. Chỉ cập nhật status trong feature_list.json khi verification đạt và có evidence mới.
