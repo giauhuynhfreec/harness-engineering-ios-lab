@@ -1,1 +1,1 @@
-Khi tìm simctl và mở nguồn, app phải mở ghi chú Simulator.
+Lập bản đồ để một phiên mới tự tìm được nơi import fixture, cách dữ liệu vào kết quả tìm kiếm và nơi mở ghi chú nguồn. Ghi lại kỳ vọng persistence hiện tại, cách xác minh và nơi lưu trạng thái làm việc. Giữ nguyên app.
