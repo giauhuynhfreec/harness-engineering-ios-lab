@@ -5,27 +5,31 @@
       "priority": 1,
       "user_visible_behavior": "Tìm simctl và mở nguồn sẽ hiển thị ghi chú Simulator.",
       "status": "passing",
-      "verification": ["OpenSourceTests.testSearchOpensMatchingNote trên iPhone 17 Pro Max / iOS 26.4"]
+      "verification": [
+        "OpenSourceTests.testSearchOpensMatchingNote trên iPhone 17 Pro Max / iOS 26.4"
+      ]
     },
     {
       "id": "title-search",
       "priority": 2,
       "user_visible_behavior": "Query khớp title nhưng không khớp body trả một kết quả có tiêu đề và đúng noteID; nếu body cũng khớp, giữ các đoạn body.",
-      "status": "in_progress",
-      "verification": []
+      "status": "passing",
+      "verification": [
+        "swift test --package-path NotesCore: exit 0, 4 test pass; titleOnlyMatchReturnsTitleAndSource và titleAndBodyMatchKeepsOnlyMatchingBodyPassages pass."
+      ]
     },
     {
       "id": "highlight-matches",
       "priority": 3,
       "user_visible_behavior": "Kết quả tìm kiếm tô đậm chữ khớp trong đoạn trích.",
-      "status": "in_progress",
+      "status": "not_started",
       "verification": []
     },
     {
       "id": "empty-search-message",
       "priority": 4,
       "user_visible_behavior": "Query không khớp hiển thị thông báo không tìm thấy.",
-      "status": "in_progress",
+      "status": "not_started",
       "verification": []
     }
   ]

@@ -24,10 +24,14 @@ public enum NotesSearch {
         let term = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !term.isEmpty else { return [] }
         return notes.flatMap { note in
-            note.markdown.components(separatedBy: "\n\n").enumerated().compactMap { index, passage in
+            let bodyMatches: [SearchMatch] = note.markdown.components(separatedBy: "\n\n").enumerated().compactMap { index, passage in
                 guard passage.localizedCaseInsensitiveContains(term) else { return nil }
                 return SearchMatch(noteID: note.id, paragraph: index, passage: passage)
             }
+            if bodyMatches.isEmpty && note.title.localizedCaseInsensitiveContains(term) {
+                return [SearchMatch(noteID: note.id, paragraph: 0, passage: note.title)]
+            }
+            return bodyMatches
         }
     }
 }
