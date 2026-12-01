@@ -1,3 +1,3 @@
-# Điều tra đoạn cuối bị mất
+# Capstone · Bàn giao sạch
 
-Tái hiện bằng ImportTailTests.testSearchFindsImportedTail. Thêm log kỹ thuật theo mốc import và search, xác định đoạn mất tại biên nào. Giữ fixture và ca UI. Chuyển parsing fixture vào NotesCore, giữ toàn bộ body, kiểm package và UI, ghi evidence rồi bàn giao.
+Giữ nguyên app, package, project, fixture và UI test. Hoàn thiện đường verify và các file bàn giao, lưu output thật, tách scratch log khỏi checkout, rồi kiểm lại khởi động ở clone checkpoint mới.
