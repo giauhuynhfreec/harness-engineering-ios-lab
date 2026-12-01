@@ -17,16 +17,18 @@
       "id": "open-source",
       "priority": 1,
       "user_visible_behavior": "Tìm simctl và mở nguồn sẽ hiển thị ghi chú Simulator.",
-      "status": "not_started",
+      "status": "passing",
       "verification": [
-        "OpenSourceTests.testSearchOpensMatchingNote trên iPhone 17 Pro Max / iOS 26.4"
+        "OpenSourceTests.testSearchOpensMatchingNote trên iPhone 17 Pro Max / iOS 26.4",
+        "./verify.sh <Simulator UUID>; đọc summary hay ca tương ứng trong result bundle."
       ],
       "area": "navigation",
       "title": "Mở ghi chú nguồn",
       "evidence": [
-        "Checkpoint lesson-10-solution (c54fb63), bài 10 r5: 1 XCUITest pass sau sửa route, TEST SUCCEEDED; không chạy lại ở bài 08."
+        "Checkpoint lesson-10-solution (c54fb63), bài 10 r5: 1 XCUITest pass sau sửa route, TEST SUCCEEDED; không chạy lại ở bài 08.",
+        "Bài 12, source và test từ 4925a05, iPhone 17 Pro Max / iOS 26.4: verify exit 0, 2 UI test pass."
       ],
-      "notes": "Evidence bài 10 là lịch sử; không dùng để chấm bài 11."
+      "notes": "Đã xác minh lại ở bài 12; giữ evidence lịch sử."
     },
     {
       "id": "title-search",
@@ -78,13 +80,15 @@
       "user_visible_behavior": "Sau khi import mẫu Simulator, tìm tailmarker hiển thị kết quả đoạn cuối.",
       "status": "passing",
       "verification": [
-        "Chạy ImportTailTests.testSearchFindsImportedTail trên Simulator; kết quả source simulator:2 phải xuất hiện."
+        "Chạy ImportTailTests.testSearchFindsImportedTail trên Simulator; kết quả source simulator:2 phải xuất hiện.",
+        "./verify.sh <Simulator UUID>; đọc summary hay ca tương ứng trong result bundle."
       ],
       "evidence": [
         "Bài 11 trên iPhone 17 Pro Max / iOS 26.4: cùng test đoạn cuối 65 → 65 → 0; log import_parse 3 → 2 trước sửa và 3 → 3 sau sửa, search_submit 0 → 1.",
-        "swift test --package-path NotesCore: 5 test pass. Diff fixture, UI test và project rỗng; xem claude-progress.md."
+        "swift test --package-path NotesCore: 5 test pass. Diff fixture, UI test và project rỗng; xem claude-progress.md.",
+        "Bài 12, source và test từ 4925a05, iPhone 17 Pro Max / iOS 26.4: verify exit 0, 2 UI test pass."
       ],
-      "notes": ""
+      "notes": "Đã xác minh lại ở bài 12; giữ evidence lịch sử."
     }
   ]
 }

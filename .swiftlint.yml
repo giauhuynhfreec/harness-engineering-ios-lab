@@ -1,0 +1,10 @@
+included:
+  - NotesCore/Sources
+  - NotesCore/Tests
+  - NotesLab
+  - NotesLabUITests
+
+only_rules:
+  - force_cast
+  - force_try
+  - trailing_whitespace
