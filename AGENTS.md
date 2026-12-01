@@ -1,10 +1,6 @@
 # Notes Lab
 
-Logic tìm kiếm nằm trong NotesCore. Điều hướng kết quả nằm trong NotesLab.
-
-- Đọc feature_list.json và claude-progress.md. Chỉ làm feature mở nguồn.
-- Chạy ./init.sh để kiểm baseline package và sinh project.
-- Dùng XCUITest trên iPhone 17 Pro Max / iOS 26.4 để xác minh hành vi điều hướng.
-- Ghi evidence đỏ và xanh trước khi chuyển feature sang passing.
-
-- Bộ kiểm của bài 02 chạy bằng `./verify.sh`. Dùng toolchain trong README. Ghi exit code và bước lỗi trước khi mới lên kế hoạch sửa.
+- Đọc [PRODUCT.md](PRODUCT.md) để biết hành vi và phạm vi persistence.
+- Đọc [ARCHITECTURE.md](ARCHITECTURE.md) để tìm entry point import, search, UI và test.
+- Đọc [feature_list.json](feature_list.json) và [claude-progress.md](claude-progress.md) trước khi sửa.
+- Chạy `./verify.sh` cho package test và Simulator build. Xem bài 10 để chạy test mở nguồn trên UI.
