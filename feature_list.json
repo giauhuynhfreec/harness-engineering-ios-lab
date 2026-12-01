@@ -6,7 +6,7 @@
       "user_visible_behavior": "Tìm theo tiêu đề có thể mở nguồn. Kết quả khớp đoạn không bị trùng.",
       "status": "not_started",
       "verification": [
-        "CLANG_MODULE_CACHE_PATH=\"$PWD/.build/clang-cache\" swift test --package-path NotesCore --disable-sandbox --cache-path \"$PWD/.build/swift-cache\""
+        "./init.sh"
       ]
     }
   ]
