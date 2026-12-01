@@ -1,5 +1,5 @@
 # Tiến độ Notes Lab
 
-- Bài 08 đã kiểm title-search ở checkpoint eabff62 và điền verification, evidence vào feature_list.json. Test lọc chạy đúng 2 ca, exit 0; không có thay đổi source hoặc test.
-- jq -er -f scripts/check-feature-list.jq feature_list.json trả FEATURE LIST OK. Checker kiểm nội dung bản ghi; log Swift Testing xác minh hành vi.
-- Lượt này chỉ kiểm package. Open-source giữ evidence XCUITest lịch sử. Hai việc UI vẫn chờ trong feature_list.json.
+- Bài 08 đã kiểm hợp đồng title-search của NotesCore và gắn evidence vào feature_list.json.
+- Evidence open-source từ bài 10 thuộc checkpoint lịch sử, chưa áp dụng cho source hiện tại.
+- Bài 09 nhận yêu cầu audit từ task-prompt.md. Chưa có kết luận cho luồng app ở checkpoint này.

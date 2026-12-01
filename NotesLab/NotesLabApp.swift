@@ -63,7 +63,7 @@ struct NotesView: View {
 
     private func importFixtures() {
         do {
-            notes = try ["simulator", "testing"].map { id in
+            notes = try ["simulator", "verification"].map { id in
                 guard let url = Bundle.main.url(forResource: id, withExtension: "txt") else {
                     throw CocoaError(.fileNoSuchFile)
                 }

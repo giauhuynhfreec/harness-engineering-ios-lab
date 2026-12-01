@@ -17,7 +17,7 @@
       "id": "open-source",
       "priority": 1,
       "user_visible_behavior": "Tìm simctl và mở nguồn sẽ hiển thị ghi chú Simulator.",
-      "status": "passing",
+      "status": "in_progress",
       "verification": [
         "OpenSourceTests.testSearchOpensMatchingNote trên iPhone 17 Pro Max / iOS 26.4"
       ],
@@ -26,7 +26,7 @@
       "evidence": [
         "Checkpoint lesson-10-solution (c54fb63), bài 10 r5: 1 XCUITest pass sau sửa route, TEST SUCCEEDED; không chạy lại ở bài 08."
       ],
-      "notes": ""
+      "notes": "Đang xác minh lại ở bài 09; evidence bên trên thuộc checkpoint lịch sử."
     },
     {
       "id": "title-search",

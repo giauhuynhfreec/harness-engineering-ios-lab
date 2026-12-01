@@ -1,5 +1,5 @@
 # Handoff Notes Lab
 
-1. Kiểm checkout, chạy ./init.sh và đọc feature_list.json.
-2. Đọc verification và evidence của title-search trong feature_list.json. Kiểm cấu trúc bằng jq -er -f scripts/check-feature-list.jq feature_list.json.
-3. Khi được giao, chọn đúng một việc trong các mục not_started theo priority. Đọc docs/ui-verification.md nếu việc đi qua UI.
+1. Đọc task-prompt.md và claim cần audit.
+2. Giữ title-search ở trạng thái hiện tại; tập trung luồng open-source đã được giao.
+3. Ghi kết luận cùng evidence mới vào phiếu evaluator trước khi bàn giao.
