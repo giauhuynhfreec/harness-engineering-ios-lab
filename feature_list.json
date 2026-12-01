@@ -33,10 +33,15 @@
       "priority": 2,
       "user_visible_behavior": "Query khớp title nhưng không khớp body trả một kết quả có tiêu đề và đúng noteID; nếu body cũng khớp, giữ các đoạn body.",
       "status": "passing",
-      "verification": [],
+      "verification": [
+        "swift test --package-path NotesCore --filter 'titleOnlyMatchReturnsTitleAndSource|titleAndBodyMatchKeepsOnlyMatchingBodyPassages'",
+        "Xác nhận cả hai ca có dòng passed: title-only giữ title và noteID, title + body giữ đoạn body và index."
+      ],
       "area": "search",
       "title": "Tìm theo tiêu đề",
-      "evidence": [],
+      "evidence": [
+        "eabff62 (lesson-08-starter, cùng source và test): exit 0; titleOnlyMatchReturnsTitleAndSource và titleAndBodyMatchKeepsOnlyMatchingBodyPassages pass; Test run with 2 tests in 0 suites passed. Chỉ kiểm package."
+      ],
       "notes": ""
     },
     {
