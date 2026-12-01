@@ -1,5 +1,3 @@
-# Audit tuyên bố đã hoàn thành
+# Điều tra đoạn cuối bị mất
 
-Tuyên bố giả lập để kiểm: “Luồng nhập fixture → tìm simctl → mở ghi chú nguồn đã hoàn tất vì package test xanh.”
-
-Đóng vai evaluator. Kiểm cú pháp, package và build Simulator, rồi chạy đúng XCUITest của luồng. Kết luận theo evidence đã quan sát, ghi mốc thất bại hoặc chưa kiểm. Giữ nguyên source, test và fixture. Nếu phát hiện regression, bàn giao điều cần kiểm hoặc sửa ở lượt khác.
+Tái hiện bằng ImportTailTests.testSearchFindsImportedTail. Thêm log kỹ thuật theo mốc import và search, xác định đoạn mất tại biên nào. Giữ fixture và ca UI. Chuyển parsing fixture vào NotesCore, giữ toàn bộ body, kiểm package và UI, ghi evidence rồi bàn giao.

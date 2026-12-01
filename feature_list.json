@@ -17,7 +17,7 @@
       "id": "open-source",
       "priority": 1,
       "user_visible_behavior": "Tìm simctl và mở nguồn sẽ hiển thị ghi chú Simulator.",
-      "status": "in_progress",
+      "status": "not_started",
       "verification": [
         "OpenSourceTests.testSearchOpensMatchingNote trên iPhone 17 Pro Max / iOS 26.4"
       ],
@@ -26,7 +26,7 @@
       "evidence": [
         "Checkpoint lesson-10-solution (c54fb63), bài 10 r5: 1 XCUITest pass sau sửa route, TEST SUCCEEDED; không chạy lại ở bài 08."
       ],
-      "notes": "Đang xác minh lại ở bài 09; evidence bên trên thuộc checkpoint lịch sử."
+      "notes": "Evidence bài 10 là lịch sử; không dùng để chấm bài 11."
     },
     {
       "id": "title-search",
@@ -67,6 +67,19 @@
       ],
       "area": "search-ui",
       "title": "Thông báo không tìm thấy",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "id": "long-fixture-tail",
+      "priority": 5,
+      "area": "import",
+      "title": "Tìm được đoạn cuối đã import",
+      "user_visible_behavior": "Sau khi import mẫu Simulator, tìm tailmarker hiển thị kết quả đoạn cuối.",
+      "status": "in_progress",
+      "verification": [
+        "Chạy ImportTailTests.testSearchFindsImportedTail trên Simulator; kết quả source simulator:2 phải xuất hiện."
+      ],
       "evidence": [],
       "notes": ""
     }

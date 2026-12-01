@@ -3,3 +3,5 @@ Simulator
 Use simctl to boot a device.
 
 The simulator runtime is separate from the SDK.
+
+The tailmarker belongs to the final paragraph of this fixture.

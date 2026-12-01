@@ -1,5 +1,5 @@
 # Handoff Notes Lab
 
-1. Đọc docs/evaluator-rubric.md và xác nhận HEAD, destination, log lần chạy.
-2. Khi được giao sửa, bắt đầu ở danh sách fixture trong importFixtures. Tái hiện assertion đầu rồi kiểm lại cùng ca với result bundle mới.
-3. Chỉ cập nhật status trong feature_list.json khi verification đạt và có evidence mới.
+1. Đọc task-prompt.md và chọn feature long-fixture-tail.
+2. Chạy ca UI trên Simulator, giữ log theo từng lượt.
+3. Đối chiếu evidence từ runtime với phạm vi trong sprint contract.

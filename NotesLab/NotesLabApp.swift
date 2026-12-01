@@ -63,13 +63,13 @@ struct NotesView: View {
 
     private func importFixtures() {
         do {
-            notes = try ["simulator", "verification"].map { id in
+            notes = try ["simulator", "testing"].map { id in
                 guard let url = Bundle.main.url(forResource: id, withExtension: "txt") else {
                     throw CocoaError(.fileNoSuchFile)
                 }
                 let text = try String(contentsOf: url, encoding: .utf8)
                 let parts = text.components(separatedBy: "\n\n")
-                return Note(id: id, title: parts[0], markdown: parts.dropFirst().joined(separator: "\n\n"))
+                return Note(id: id, title: parts[0], markdown: parts.dropFirst().prefix(2).joined(separator: "\n\n"))
             }
         } catch {
             importFailed = true
