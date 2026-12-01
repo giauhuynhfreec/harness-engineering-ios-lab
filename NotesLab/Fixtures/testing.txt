@@ -1,0 +1,5 @@
+Verification
+
+Use Swift Testing to check the package.
+
+Use XCUITest to exercise navigation.

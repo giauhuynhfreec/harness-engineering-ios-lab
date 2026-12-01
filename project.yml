@@ -1,0 +1,24 @@
+name: NotesLab
+options:
+  deploymentTarget:
+    iOS: "18.0"
+packages:
+  NotesCore:
+    path: NotesCore
+targets:
+  NotesLab:
+    type: application
+    platform: iOS
+    sources: [NotesLab]
+    dependencies:
+      - package: NotesCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.harnesslab.notes
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "6.0"
+schemes:
+  NotesLab:
+    build:
+      targets:
+        NotesLab: all
