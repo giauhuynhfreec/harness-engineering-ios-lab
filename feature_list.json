@@ -1,11 +1,11 @@
 {
   "features": [
     {
-      "id": "search-title",
+      "id": "open-source",
       "priority": 1,
-      "user_visible_behavior": "Tìm theo tiêu đề có thể mở nguồn. Kết quả khớp đoạn không bị trùng.",
+      "user_visible_behavior": "Tìm simctl và mở nguồn sẽ hiển thị ghi chú Simulator.",
       "status": "not_started",
-      "verification": ["swift test --package-path NotesCore"]
+      "verification": ["OpenSourceTests.testSearchOpensMatchingNote trên iPhone 17 Pro Max / iOS 26.4"]
     }
   ]
 }

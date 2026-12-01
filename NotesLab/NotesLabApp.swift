@@ -39,7 +39,7 @@ struct NotesView: View {
                             if let note = notes.first(where: { $0.id == match.noteID }) {
                                 VStack(alignment: .leading) {
                                     Text(match.passage)
-                                    NavigationLink("Mở nguồn") { detail(note) }
+                                    NavigationLink("Mở nguồn") { detail(notes.first(where: { $0.id != note.id }) ?? note) }
                                         .accessibilityIdentifier("open-source-\(match.id)")
                                 }
                             }

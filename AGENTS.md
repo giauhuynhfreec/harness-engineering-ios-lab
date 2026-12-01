@@ -1,8 +1,8 @@
 # Notes Lab
 
-Logic tìm kiếm nằm trong NotesCore, giao diện nằm trong NotesLab. Chỉ làm feature được chọn từ feature_list.json.
+Logic tìm kiếm nằm trong NotesCore. Điều hướng kết quả nằm trong NotesLab.
 
-- Đọc claude-progress.md và chạy ./init.sh trước khi sửa.
-- Khi tìm theo tiêu đề, trả một kết quả có thể mở nguồn nếu nội dung không khớp. Khi nội dung đã khớp, giữ đúng các đoạn hiện có, tránh kết quả trùng.
-- Giữ tìm kiếm không phân biệt hoa thường và query trắng trả rỗng.
-- Kiểm bằng swift test --package-path NotesCore. Ghi bằng chứng trước khi đổi trạng thái sang passing.
+- Đọc feature_list.json và claude-progress.md. Chỉ làm feature mở nguồn.
+- Chạy ./init.sh để kiểm baseline package và sinh project.
+- Dùng XCUITest trên iPhone 17 Pro Max / iOS 26.4 để xác minh hành vi điều hướng.
+- Ghi evidence đỏ và xanh trước khi chuyển feature sang passing.

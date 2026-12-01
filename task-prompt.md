@@ -1,1 +1,1 @@
-Thêm khả năng tìm theo tiêu đề ghi chú.
+Khi tìm simctl và mở nguồn, app phải mở ghi chú Simulator.
