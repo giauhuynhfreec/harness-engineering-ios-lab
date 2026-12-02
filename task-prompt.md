@@ -1,3 +1,3 @@
-# Capstone · Bàn giao sạch
+# Lab loop · Tìm kiếm Notes Lab
 
-Giữ nguyên app, package, project, fixture và UI test. Hoàn thiện đường verify và các file bàn giao, lưu output thật, tách scratch log khỏi checkout, rồi kiểm lại khởi động ở clone checkpoint mới.
+Tái hiện candidate làm thiếu title-only rồi thêm title trùng. Viết goal và controller chạy tối đa ba lượt. Chỉ ghi candidate và state ngoài checkout. Evaluator kiểm output với fixture riêng và không được sửa trong loop. Giữ source iOS, Swift Package, test và config.

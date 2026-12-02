@@ -1,0 +1,23 @@
+{
+  "body_search": {
+    "blank_query": [],
+    "body_only": [{"noteID":"simulator","paragraph":1,"passage":"Use simctl."}],
+    "title_only": [],
+    "title_and_body": [{"noteID":"simulator","paragraph":1,"passage":"Use Simulator."}]
+  },
+  "duplicate_title": {
+    "blank_query": [],
+    "body_only": [{"noteID":"simulator","paragraph":1,"passage":"Use simctl."}],
+    "title_only": [{"noteID":"simulator","paragraph":0,"passage":"Simulator"}],
+    "title_and_body": [
+      {"noteID":"simulator","paragraph":0,"passage":"Simulator"},
+      {"noteID":"simulator","paragraph":1,"passage":"Use Simulator."}
+    ]
+  },
+  "body_priority": {
+    "blank_query": [],
+    "body_only": [{"noteID":"simulator","paragraph":1,"passage":"Use simctl."}],
+    "title_only": [{"noteID":"simulator","paragraph":0,"passage":"Simulator"}],
+    "title_and_body": [{"noteID":"simulator","paragraph":1,"passage":"Use Simulator."}]
+  }
+}
