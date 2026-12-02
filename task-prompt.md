@@ -1,3 +1,3 @@
-# Lab loop · Tìm kiếm Notes Lab
+# Lab graph · Route theo evidence
 
-Tái hiện candidate làm thiếu title-only rồi thêm title trùng. Viết goal và controller chạy tối đa ba lượt. Chỉ ghi candidate và state ngoài checkout. Evaluator kiểm output với fixture riêng và không được sửa trong loop. Giữ source iOS, Swift Package, test và config.
+So đường tuyến tính chạy một candidate với graph có preflight, implement, verify và các trạng thái kết thúc. Lưu state và cạnh đã đi. Dùng cùng fixture, maker và evaluator của bài 13. Giữ nguyên app, package, test và project config.
