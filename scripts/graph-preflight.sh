@@ -15,7 +15,7 @@ if ! test -s "$reference"; then
     printf '%s\n' MISSING_REFERENCE
     exit 2
 fi
-if ! jq -e 'type == "object" and length > 0' "$reference" >/dev/null; then
+if ! jq -es 'length == 1 and (.[0] | type == "object" and length > 0)' "$reference" >/dev/null; then
     printf '%s\n' INVALID_REFERENCE
     exit 2
 fi
